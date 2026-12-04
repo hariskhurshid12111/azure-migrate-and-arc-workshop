@@ -1,4 +1,4 @@
-# 🏢 Azure Migrate & Arc Workshop
+# 🏢 Azure Migrate (catalyst ) & Arc Workshop
 
 **End-to-End Azure Migration & Hybrid Management Workshop**
 
